@@ -1,0 +1,6 @@
+{
+  "name": "Redrock Run",
+  "description": "Pilot a blocky twin-tail fighter jet low over a turquoise canyon river, weave beneath rock arches, and blast enemy interceptors into voxel fireballs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
